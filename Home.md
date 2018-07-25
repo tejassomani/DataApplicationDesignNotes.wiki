@@ -23,7 +23,7 @@ If you want to add response time percentiles to the monitoring dashboards for yo
 ## Data Modeling
 For highly interconnected data, the document model is awkward, the relational model is accept‐ able, and graph models (see “Graph-Like Data Models” on page 49) are the most natural
 
-### Document Databases are schema-on-read. The structure of the data is implicit, and only interpreted when the data is read. (Dynamic type checking - runtime)
+**Document Databases are schema-on-read**. The structure of the data is implicit, and only interpreted when the data is read. (Dynamic type checking - runtime)
 Advantages: 
 1) each document doesn't need to have the same structure
 2) storage locality in case where entire/most document needs to be accessed by application (unlike relational db's where the joins can be complex and time consuming) 
@@ -33,5 +33,5 @@ Disadv:
 Update Document -> the entire document needs to be rewritten
 generally, only updates that don't change the encoded size can be performed in-place (so try to avoid writes that increase the size of the document).
 
-### Relational Databases are schema-on-write - this is like, static type checking
+**Relational Databases are schema-on-write** - like, static type checking
 
