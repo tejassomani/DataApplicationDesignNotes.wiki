@@ -1,6 +1,7 @@
 From Book - 
 [Designing Data Intensive Applications](https://www.amazon.com/Designing-Data-Intensive-Applications-Reliable-Maintainable/dp/1449373321/ref=sr_1_1?ie=UTF8&qid=1532480515&sr=8-1&keywords=design+data+intensive+applications)
 
+## Main Items to Consider
 1) Reliability - Hardware Faults, Software failures, Human Errors
 
 2) Scalability - Dealing with Increasing load. Example: Twitter - Home timelines
@@ -18,3 +19,6 @@ In order to figure out how bad your outliers are, you can look at higher percent
 
 Head-line blocking -> it only takes a small number of slow requests to hold up the processing of subsequent requests—an effect.
 If you want to add response time percentiles to the monitoring dashboards for your services, you need to efficiently calculate them on an ongoing basis. For example, you may want to keep a rolling window of response times of requests in the last 10 minutes. Every minute, you calculate the median and various percentiles over the values in that window and plot those metrics on a graph.
+
+## Data Modeling
+For highly interconnected data, the document model is awkward, the relational model is accept‐ able, and graph models (see “Graph-Like Data Models” on page 49) are the most natural
