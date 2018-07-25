@@ -12,3 +12,6 @@ Latency and response time are often used synonymously, but they are not the same
 Response time - > Mean (avg not a very good metric/indicator) 
                   Median - 50th percentile
 In order to figure out how bad your outliers are, you can look at higher percentiles: the 95th, 99th, and 99.9th percentiles are common (abbreviated p95, p99, and p999). They are the response time thresholds at which 95%, 99%, or 99.9% of requests are faster than that particular threshold. For example, **if the 95th percentile response time is 1.5 seconds, that means 95 out of 100 requests take less than 1.5 seconds, and 5 out of 100 requests take 1.5 seconds or more**
+
+Head-line blocking -> it only takes a small number of slow requests to hold up the processing of subsequent requests—an effect.
+If you want to add response time percentiles to the monitoring dashboards for your services, you need to efficiently calculate them on an ongoing basis. For example, you may want to keep a rolling window of response times of requests in the last 10 minutes. Every minute, you calculate the median and various percentiles over the values in that window and plot those metrics on a graph.
