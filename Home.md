@@ -1,3 +1,6 @@
+From Book - 
+[Designing Data Intensive Applications](https://www.amazon.com/Designing-Data-Intensive-Applications-Reliable-Maintainable/dp/1449373321/ref=sr_1_1?ie=UTF8&qid=1532480515&sr=8-1&keywords=design+data+intensive+applications)
+
 1) Reliability - Hardware Faults, Software failures, Human Errors
 
 2) Scalability - Dealing with Increasing load. Example: Twitter - Home timelines
