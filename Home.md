@@ -1,7 +1,7 @@
 From Book - 
 [Designing Data Intensive Applications](https://www.amazon.com/Designing-Data-Intensive-Applications-Reliable-Maintainable/dp/1449373321/ref=sr_1_1?ie=UTF8&qid=1532480515&sr=8-1&keywords=design+data+intensive+applications)
 
-## Main Items to Consider
+## Items to Consider
 1) Reliability - Hardware Faults, Software failures, Human Errors
 
 2) Scalability - Dealing with Increasing load. Example: Twitter - Home timelines
@@ -22,3 +22,17 @@ If you want to add response time percentiles to the monitoring dashboards for yo
 
 ## Data Modeling
 For highly interconnected data, the document model is awkward, the relational model is accept‐ able, and graph models (see “Graph-Like Data Models” on page 49) are the most natural
+
+Document Databases are schema-on-read. The structure of the data is implicit, and only interpreted when the data is read. (Dynamic type checking - runtime)
+Advantages: 
+1) each document doesn't need to have the same structure
+2) storage locality in case where entire/most document needs to be accessed by application (unlike relational db's where the joins can be complex and time consuming) 
+
+Disadv:
+1) The locality advantage applies if you need large parts of the document at same time. The DB needs to load the entire document, even if only a small portion is accessed.
+Update Document -> the entire document needs to be rewritten
+generally, only updates that don't change the encoded size can be performed in-place (so try to avoid writes that increase the size of the document).
+
+
+Relational Databases are schema-on-write - this is like, static type checking
+
