@@ -21,7 +21,8 @@ Head-line blocking -> it only takes a small number of slow requests to hold up t
 If you want to add response time percentiles to the monitoring dashboards for your services, you need to efficiently calculate them on an ongoing basis. For example, you may want to keep a rolling window of response times of requests in the last 10 minutes. Every minute, you calculate the median and various percentiles over the values in that window and plot those metrics on a graph.
 
 ## Data Modeling
-For highly interconnected data, the document model is awkward, the relational model is accept‐ able, and graph models (see “Graph-Like Data Models” on page 49) are the most natural
+For one-to-many relationships (tree-structured data) or no relationships between records, the document model works well.
+For highly interconnected data (many to many relationships), the document model is awkward, the relational model is acceptable, and graph models are the most natural
 
 **Document Databases are schema-on-read**. The structure of the data is implicit, and only interpreted when the data is read. (Dynamic type checking - runtime)
 Advantages: 
